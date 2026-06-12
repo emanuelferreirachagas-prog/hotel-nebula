@@ -1,0 +1,272 @@
+[{
+  "_id": "ObjectId('hpd2025001')",
+  "reserva_id": "ObjectId('rsv2024001')",
+  "hospede_id": "ObjectId('hsp001')",
+  "quarto_id": "ObjectId('qrt101')",
+  "checkin_real": "2025-04-10T14:35:00Z",
+  "checkout_real": "2025-04-14T11:10:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc005')",
+  "funcionario_checkout_id": "ObjectId('fnc008')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc003')",
+      "nome": "Café da manhã",
+      "quantidade": 2,
+      "preco_unitario": 45,
+      "total": 90,
+      "data": "2025-04-11T08:15:00Z"
+    },
+    {
+      "servico_id": "ObjectId('svc011')",
+      "nome": "Lavanderia",
+      "quantidade": 1,
+      "preco_unitario": 80,
+      "total": 80,
+      "data": "2025-04-12T10:00:00Z"
+    },
+    {
+      "servico_id": "ObjectId('svc019')",
+      "nome": "Minibar",
+      "quantidade": 3,
+      "preco_unitario": 25,
+      "total": 75,
+      "data": "2025-04-13T22:30:00Z"
+    }
+  ],
+  "total_servicos": 245,
+  "total_diarias": 1000,
+  "total_geral": 1245,
+  "observacoes": "Hóspede solicitou late checkout, atendido."
+},
+{
+  "_id": "ObjectId('hpd2025002')",
+  "reserva_id": "ObjectId('rsv2025002')",
+  "hospede_id": "ObjectId('hsp002')",
+  "quarto_id": "ObjectId('qrt102')",
+  "checkin_real": "2025-04-12T15:10:00Z",
+  "checkout_real": "2025-04-15T10:00:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc005')",
+  "funcionario_checkout_id": "ObjectId('fnc007')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc019')",
+      "nome": "Minibar",
+      "quantidade": 2,
+      "preco_unitario": 25,
+      "total": 50,
+      "data": "2025-04-13T19:00:00Z"
+    }
+  ],
+  "total_servicos": 50,
+  "total_diarias": 750,
+  "total_geral": 800,
+  "observacoes": ""
+},
+{
+  "_id": "ObjectId('hpd2025003')",
+  "reserva_id": "ObjectId('rsv2025003')",
+  "hospede_id": "ObjectId('hsp003')",
+  "quarto_id": "ObjectId('qrt203')",
+  "checkin_real": "2025-04-14T16:00:00Z",
+  "checkout_real": "2025-04-18T11:30:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc007')",
+  "funcionario_checkout_id": "ObjectId('fnc008')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc005')",
+      "nome": "Jantar - Room Service",
+      "quantidade": 1,
+      "preco_unitario": 120,
+      "total": 120,
+      "data": "2025-04-15T21:15:00Z"
+    },
+    {
+      "servico_id": "ObjectId('svc022')",
+      "nome": "Estacionamento",
+      "quantidade": 4,
+      "preco_unitario": 40,
+      "total": 160,
+      "data": "2025-04-18T11:00:00Z"
+    }
+  ],
+  "total_servicos": 280,
+  "total_diarias": 3000,
+  "total_geral": 3280,
+  "observacoes": "Cliente VIP, solicitou garrafa de vinho cortesia na entrada."
+},
+{
+  "_id": "ObjectId('hpd2025004')",
+  "reserva_id": "ObjectId('rsv2025004')",
+  "hospede_id": "ObjectId('hsp004')",
+  "quarto_id": "ObjectId('qrt103')",
+  "checkin_real": "2025-05-01T14:00:00Z",
+  "checkout_real": "2025-05-04T10:45:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc005')",
+  "funcionario_checkout_id": "ObjectId('fnc007')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc003')",
+      "nome": "Café da manhã",
+      "quantidade": 3,
+      "preco_unitario": 45,
+      "total": 135,
+      "data": "2025-05-02T08:30:00Z"
+    }
+  ],
+  "total_servicos": 135,
+  "total_diarias": 1350,
+  "total_geral": 1485,
+  "observacoes": "Hospedada com duas crianças."
+},
+{
+  "_id": "ObjectId('hpd2025005')",
+  "reserva_id": "ObjectId('rsv2025005')",
+  "hospede_id": "ObjectId('hsp005')",
+  "quarto_id": "ObjectId('qrt201')",
+  "checkin_real": "2025-05-10T14:55:00Z",
+  "checkout_real": null,
+  "status": "em_andamento",
+  "funcionario_checkin_id": "ObjectId('fnc007')",
+  "funcionario_checkout_id": null,
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc011')",
+      "nome": "Lavanderia",
+      "quantidade": 2,
+      "preco_unitario": 40,
+      "total": 80,
+      "data": "2025-05-11T14:00:00Z"
+    }
+  ],
+  "total_servicos": 80,
+  "total_diarias": 1200,
+  "total_geral": 1280,
+  "observacoes": "Hóspede estendeu a estadia por mais uma noite diretamente na recepção."
+},
+{
+  "_id": "ObjectId('hpd2025006')",
+  "reserva_id": "ObjectId('rsv2025006')",
+  "hospede_id": "ObjectId('hsp006')",
+  "quarto_id": "ObjectId('qrt301')",
+  "checkin_real": "2025-05-15T11:20:00Z",
+  "checkout_real": "2025-05-17T07:00:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc005')",
+  "funcionario_checkout_id": "ObjectId('fnc008')",
+  "servicos_consumidos": [],
+  "total_servicos": 0,
+  "total_diarias": 600,
+  "total_geral": 600,
+  "observacoes": "Check-out expresso realizado de madrugada devido a voo."
+},
+{
+  "_id": "ObjectId('hpd2025007')",
+  "reserva_id": "ObjectId('rsv2025007')",
+  "hospede_id": "ObjectId('hsp007')",
+  "quarto_id": "ObjectId('qrt202')",
+  "checkin_real": null,
+  "checkout_real": null,
+  "status": "cancelada",
+  "funcionario_checkin_id": null,
+  "funcionario_checkout_id": null,
+  "servicos_consumidos": [],
+  "total_servicos": 0,
+  "total_diarias": 0,
+  "total_geral": 0,
+  "observacoes": "Cancelamento realizado com 48h de antecedência. Sem cobrança de multa."
+},
+{
+  "_id": "ObjectId('hpd2025008')",
+  "reserva_id": "ObjectId('rsv2025008')",
+  "hospede_id": "ObjectId('hsp008')",
+  "quarto_id": "ObjectId('qrt302')",
+  "checkin_real": "2025-05-20T15:30:00Z",
+  "checkout_real": "2025-05-25T12:00:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc007')",
+  "funcionario_checkout_id": "ObjectId('fnc007')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc003')",
+      "nome": "Café da manhã",
+      "quantidade": 5,
+      "preco_unitario": 45,
+      "total": 225,
+      "data": "2025-05-21T09:00:00Z"
+    },
+    {
+      "servico_id": "ObjectId('svc019')",
+      "nome": "Minibar",
+      "quantidade": 4,
+      "preco_unitario": 25,
+      "total": 100,
+      "data": "2025-05-23T23:00:00Z"
+    }
+  ],
+  "total_servicos": 325,
+  "total_diarias": 2600,
+  "total_geral": 2925,
+  "observacoes": ""
+},
+{
+  "_id": "ObjectId('hpd2025009')",
+  "reserva_id": "ObjectId('rsv2025009')",
+  "hospede_id": "ObjectId('hsp009')",
+  "quarto_id": "ObjectId('qrt401')",
+  "checkin_real": "2025-06-01T13:15:00Z",
+  "checkout_real": null,
+  "status": "em_andamento",
+  "funcionario_checkin_id": "ObjectId('fnc005')",
+  "funcionario_checkout_id": null,
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc030')",
+      "nome": "Massagem Spa Nebula",
+      "quantidade": 2,
+      "preco_unitario": 250,
+      "total": 500,
+      "data": "2025-06-02T16:00:00Z"
+    },
+    {
+      "servico_id": "ObjectId('svc005')",
+      "nome": "Almoço - Room Service",
+      "quantidade": 1,
+      "preco_unitario": 150,
+      "total": 150,
+      "data": "2025-06-03T13:00:00Z"
+    }
+  ],
+  "total_servicos": 650,
+  "total_diarias": 3600,
+  "total_geral": 4250,
+  "observacoes": "Hóspede estrangeiro. Solicitou jornais internacionais no quarto pela manhã."
+},
+{
+  "_id": "ObjectId('hpd2025010')",
+  "reserva_id": "ObjectId('rsv2025010')",
+  "hospede_id": "ObjectId('hsp010')",
+  "quarto_id": "ObjectId('qrt402')",
+  "checkin_real": "2025-06-05T14:40:00Z",
+  "checkout_real": "2025-06-08T11:00:00Z",
+  "status": "encerrada",
+  "funcionario_checkin_id": "ObjectId('fnc007')",
+  "funcionario_checkout_id": "ObjectId('fnc005')",
+  "servicos_consumidos": [
+    {
+      "servico_id": "ObjectId('svc019')",
+      "nome": "Minibar",
+      "quantidade": 1,
+      "preco_unitario": 25,
+      "total": 25,
+      "data": "2025-06-06T21:00:00Z"
+    }
+  ],
+  "total_servicos": 25,
+  "total_diarias": 1950,
+  "total_geral": 1975,
+  "observacoes": "Reclamou de leve ruído no ar-condicionado na primeira noite. Equipe de manutenção resolveu na manhã seguinte."
+}]

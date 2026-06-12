@@ -1,0 +1,220 @@
+[{
+  "_id": "ObjectId('fdb2025001')",
+  "hospede_id": "ObjectId('hsp001')",
+  "hospedagem_id": "ObjectId('hpd2025001')",
+  "quarto_id": "ObjectId('qrt101')",
+  "data_avaliacao": "2025-04-15T09:00:00Z",
+  "nota_geral": 4.5,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 5,
+    "conforto": 4,
+    "custo_beneficio": 4,
+    "localizacao": 5
+  },
+  "comentario": "Ótima estadia! A equipe foi muito atenciosa e o quarto estava impecável. O café da manhã é excelente. Voltarei com certeza.",
+  "resposta_hotel": {
+    "texto": "Obrigado pelo feedback, Carlos! Ficamos felizes com sua visita e esperamos recebê-lo novamente em breve.",
+    "data": "2025-04-16T10:30:00Z",
+    "funcionario_id": "ObjectId('fnc005')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025002')",
+  "hospede_id": "ObjectId('hsp002')",
+  "hospedagem_id": "ObjectId('hpd2025002')",
+  "quarto_id": "ObjectId('qrt102')",
+  "data_avaliacao": "2025-04-16T14:20:00Z",
+  "nota_geral": 4,
+  "notas_detalhadas": {
+    "limpeza": 4,
+    "atendimento": 4,
+    "conforto": 4,
+    "custo_beneficio": 4,
+    "localizacao": 4
+  },
+  "comentario": "O quarto standard atendeu bem às expectativas. Tudo bem limpo e organizado. Boa relação custo-benefício.",
+  "resposta_hotel": {
+    "texto": "Agradecemos o comentário, Mariana! Ficamos contentes que tenha tido uma boa experiência conosco.",
+    "data": "2025-04-17T09:15:00Z",
+    "funcionario_id": "ObjectId('fnc007')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025003')",
+  "hospede_id": "ObjectId('hsp003')",
+  "hospedagem_id": "ObjectId('hpd2025003')",
+  "quarto_id": "ObjectId('qrt203')",
+  "data_avaliacao": "2025-04-19T11:00:00Z",
+  "nota_geral": 5,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 5,
+    "conforto": 5,
+    "custo_beneficio": 5,
+    "localizacao": 5
+  },
+  "comentario": "Incrível! A suíte master é maravilhosa, vista perfeita para o mar. O serviço de quarto no jantar estava divino. Atendimento nota mil de toda a equipe.",
+  "resposta_hotel": {
+    "texto": "Ficamos honrados com seu comentário, Ricardo! Nosso objetivo é sempre proporcionar momentos inesquecíveis. Esperamos você para uma próxima estadia premium.",
+    "data": "2025-04-20T14:00:00Z",
+    "funcionario_id": "ObjectId('fnc006')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025004')",
+  "hospede_id": "ObjectId('hsp004')",
+  "hospedagem_id": "ObjectId('hpd2025004')",
+  "quarto_id": "ObjectId('qrt103')",
+  "data_avaliacao": "2025-05-05T16:30:00Z",
+  "nota_geral": 4.2,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 4,
+    "conforto": 4,
+    "custo_beneficio": 4,
+    "localizacao": 4
+  },
+  "comentario": "Muito bom para viajar com crianças. O quarto família é espaçoso e as comodidades ajudaram bastante. O wifi oscilou um pouco à noite, mas nada que atrapalhasse.",
+  "resposta_hotel": {
+    "texto": "Olá, Beatriz! Obrigado pelo feedback. Já repassamos a observação do wifi para nossa equipe técnica de TI para melhorias.",
+    "data": "2025-05-06T10:00:00Z",
+    "funcionario_id": "ObjectId('fnc005')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025005')",
+  "hospede_id": "ObjectId('hsp005')",
+  "hospedagem_id": "ObjectId('hpd2025005')",
+  "quarto_id": "ObjectId('qrt201')",
+  "data_avaliacao": "2025-05-12T18:15:00Z",
+  "nota_geral": 4.8,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 5,
+    "conforto": 5,
+    "custo_beneficio": 4,
+    "localizacao": 5
+  },
+  "comentario": "A suíte do segundo andar é excelente. Cama super confortável e a banheira relaxante. O atendimento da recepção na hora de estender a diária foi impecável.",
+  "resposta_hotel": {
+    "texto": "Que ótimo saber que aproveitou a suíte e nossa estrutura, Fernando! Estaremos sempre aqui para ajudar no que precisar.",
+    "data": "2025-05-13T11:20:00Z",
+    "funcionario_id": "ObjectId('fnc007')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025006')",
+  "hospede_id": "ObjectId('hsp006')",
+  "hospedagem_id": "ObjectId('hpd2025006')",
+  "quarto_id": "ObjectId('qrt301')",
+  "data_avaliacao": "2025-05-17T13:40:00Z",
+  "nota_geral": 4.5,
+  "notas_detalhadas": {
+    "limpeza": 4,
+    "atendimento": 5,
+    "conforto": 4,
+    "custo_beneficio": 5,
+    "localizacao": 5
+  },
+  "comentario": "Quarto individual perfeito para quem viaja a trabalho. Silencioso, limpo e com uma bancada ótima. O check-out de madrugada foi super rápido.",
+  "resposta_hotel": {
+    "texto": "Agradecemos a avaliação, Juliana! Ficamos felizes em apoiar sua rotina de viagens de negócios com agilidade.",
+    "data": "2025-05-18T09:05:00Z",
+    "funcionario_id": "ObjectId('fnc005')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025007')",
+  "hospede_id": "ObjectId('hsp008')",
+  "hospedagem_id": "ObjectId('hpd2025008')",
+  "quarto_id": "ObjectId('qrt302')",
+  "data_avaliacao": "2025-05-26T10:10:00Z",
+  "nota_geral": 4.6,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 4,
+    "conforto": 5,
+    "custo_beneficio": 4,
+    "localizacao": 5
+  },
+  "comentario": "Vista panorâmica muito bonita e quarto muito bem higienizado. O frigobar duplo ajudou bastante na estadia longa. Recomendo o hotel.",
+  "resposta_hotel": {
+    "texto": "Obrigado pela recomendação, Camila! É um prazer saber que a estrutura do quarto somou positivamente na sua estadia.",
+    "data": "2025-05-27T08:30:00Z",
+    "funcionario_id": "ObjectId('fnc007')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025008')",
+  "hospede_id": "ObjectId('hsp009')",
+  "hospedagem_id": "ObjectId('hpd2025009')",
+  "quarto_id": "ObjectId('qrt401')",
+  "data_avaliacao": "2025-06-04T09:50:00Z",
+  "nota_geral": 5,
+  "notas_detalhadas": {
+    "limpeza": 5,
+    "atendimento": 5,
+    "conforto": 5,
+    "custo_beneficio": 5,
+    "localizacao": 5
+  },
+  "comentario": "Amazing experience at the Presidential Suite. The view is breath-taking, the spa treatment was perfect and the staff did an outstanding job providing international newspapers.",
+  "resposta_hotel": {
+    "texto": "Thank you for the wonderful review, John! We are thrilled to hear that our Presidential Suite and personalized services made your stay so memorable. We hope to welcome you back soon.",
+    "data": "2025-06-04T15:00:00Z",
+    "funcionario_id": "ObjectId('fnc006')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025009')",
+  "hospede_id": "ObjectId('hsp010')",
+  "hospedagem_id": "ObjectId('hpd2025010')",
+  "quarto_id": "ObjectId('qrt402')",
+  "data_avaliacao": "2025-06-09T11:22:00Z",
+  "nota_geral": 3.8,
+  "notas_detalhadas": {
+    "limpeza": 4,
+    "atendimento": 4,
+    "conforto": 3,
+    "custo_beneficio": 4,
+    "localizacao": 4
+  },
+  "comentario": "O quarto é bonito e tem uma vista linda para o mar, mas o ar-condicionado fez um barulho incômodo na primeira noite. Felizmente a equipe consertou logo no dia seguinte após eu avisar.",
+  "resposta_hotel": {
+    "texto": "Pedimos desculpas pelo transtorno inicial com o ar-condicionado, Pedro. Agradecemos por nos alertar imediatamente, permitindo que nossa equipe de manutenção resolvesse o problema. Esperamos que sua próxima vinda seja perfeita!",
+    "data": "2025-06-10T09:40:00Z",
+    "funcionario_id": "ObjectId('fnc005')"
+  },
+  "visivel": true
+},
+{
+  "_id": "ObjectId('fdb2025010')",
+  "hospede_id": "ObjectId('hsp007')",
+  "hospedagem_id": "ObjectId('hpd2025007')",
+  "quarto_id": "ObjectId('qrt202')",
+  "data_avaliacao": "2025-04-29T16:00:00Z",
+  "nota_geral": 3,
+  "notas_detalhadas": {
+    "limpeza": 3,
+    "atendimento": 3,
+    "conforto": 3,
+    "custo_beneficio": 3,
+    "localizacao": 3
+  },
+  "comentario": "Não cheguei a me hospedar por imprevistos pessoais, mas precisei realizar o cancelamento. O processo pelo sistema foi aceitável, embora burocrático.",
+  "resposta_hotel": {
+    "texto": "Olá, Lucas. Lamentamos que não tenha conseguido realizar sua viagem. Nosso processo segue políticas padrões de segurança, mas buscamos sempre otimizar a experiência digital dos nossos clientes.",
+    "data": "2025-04-30T10:15:00Z",
+    "funcionario_id": "ObjectId('fnc007')"
+  },
+  "visivel": false
+}]

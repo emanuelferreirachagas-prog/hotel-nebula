@@ -1,0 +1,177 @@
+[{
+  "_id": "ObjectId('svc003')",
+  "nome": "Café da manhã",
+  "categoria": "alimentacao",
+  "descricao": "Café da manhã completo no restaurante do hotel.",
+  "preco": 45,
+  "unidade": "pessoa",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "06:30",
+    "fim": "10:30"
+  },
+  "tags": [
+    "incluso_suite",
+    "buffet",
+    "opcao_vegana"
+  ]
+},
+{
+  "_id": "ObjectId('svc005')",
+  "nome": "Room Service (Almoço/Jantar)",
+  "categoria": "alimentacao",
+  "descricao": "Refeições a la carte servidas diretamente no quarto.",
+  "preco": 120,
+  "unidade": "pedido",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "12:00",
+    "fim": "23:30"
+  },
+  "tags": [
+    "quarto",
+    "a_la_carte",
+    "taxa_servico"
+  ]
+},
+{
+  "_id": "ObjectId('svc011')",
+  "nome": "Lavanderia",
+  "categoria": "servico_geral",
+  "descricao": "Lavagem e passadoria de roupas de hóspedes.",
+  "preco": 40,
+  "unidade": "peca",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "08:00",
+    "fim": "18:00"
+  },
+  "tags": [
+    "vestuario",
+    "expresso_disponivel"
+  ]
+},
+{
+  "_id": "ObjectId('svc019')",
+  "nome": "Minibar (Consumo Padrão)",
+  "categoria": "alimentacao",
+  "descricao": "Bebidas e snacks disponíveis no frigobar do quarto.",
+  "preco": 25,
+  "unidade": "item",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "00:00",
+    "fim": "23:59"
+  },
+  "tags": [
+    "quarto",
+    "auto_servico"
+  ]
+},
+{
+  "_id": "ObjectId('svc022')",
+  "nome": "Estacionamento com Manobrista",
+  "categoria": "infraestrutura",
+  "descricao": "Uso do estacionamento coberto do hotel com seguro incluso.",
+  "preco": 40,
+  "unidade": "diaria",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "00:00",
+    "fim": "23:59"
+  },
+  "tags": [
+    "veiculo",
+    "seguranca",
+    "valet"
+  ]
+},
+{
+  "_id": "ObjectId('svc030')",
+  "nome": "Massagem Spa Nebula",
+  "categoria": "bem_estar",
+  "descricao": "Massagem relaxante corporal com óleos essenciais no Spa do hotel.",
+  "preco": 250,
+  "unidade": "sessao",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "09:00",
+    "fim": "21:00"
+  },
+  "tags": [
+    "spa",
+    "agendamento_previo",
+    "relaxamento"
+  ]
+},
+{
+  "_id": "ObjectId('svc035')",
+  "nome": "Transfer Aeroporto (In/Out)",
+  "categoria": "transporte",
+  "descricao": "Translado privativo de ida ou volta para o aeroporto internacional.",
+  "preco": 180,
+  "unidade": "corrida",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "00:00",
+    "fim": "23:59"
+  },
+  "tags": [
+    "agendamento_previo",
+    "privativo",
+    "conforto"
+  ]
+},
+{
+  "_id": "ObjectId('svc042')",
+  "nome": "Late Checkout (Até 16h)",
+  "categoria": "hospedagem",
+  "descricao": "Extensão do horário padrão de checkout mediante disponibilidade.",
+  "preco": 150,
+  "unidade": "evento",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "12:00",
+    "fim": "16:00"
+  },
+  "tags": [
+    "flexibilidade",
+    "recepcao"
+  ]
+},
+{
+  "_id": "ObjectId('svc050')",
+  "nome": "Aluguel de Sala de Reunião",
+  "categoria": "corporativo",
+  "descricao": "Uso da sala de reuniões executiva com projetor e coffee break básico.",
+  "preco": 350,
+  "unidade": "hora",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "08:00",
+    "fim": "20:00"
+  },
+  "tags": [
+    "business_center",
+    "agendamento_previo",
+    "wi_fi_dedicado"
+  ]
+},
+{
+  "_id": "ObjectId('svc055')",
+  "nome": "Cama Extra",
+  "categoria": "hospedagem",
+  "descricao": "Inclusão de uma cama de solteiro ou berço adicional no quarto.",
+  "preco": 90,
+  "unidade": "diaria",
+  "disponivel": true,
+  "horario_disponivel": {
+    "inicio": "00:00",
+    "fim": "23:59"
+  },
+  "tags": [
+    "quarto",
+    "familia",
+    "sob_demanda"
+  ]
+}]

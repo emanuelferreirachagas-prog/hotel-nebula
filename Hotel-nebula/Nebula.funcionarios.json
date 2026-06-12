@@ -1,0 +1,227 @@
+[{
+  "_id": "ObjectId('fnc005')",
+  "nome": "Juliana Martins",
+  "cpf": "987.654.321-11",
+  "email": "juliana.martins@hotelnebula.com",
+  "telefone": "+55 21 99123-4567",
+  "cargo": "recepcionista",
+  "departamento": "recepção",
+  "turno": {
+    "tipo": "manha",
+    "entrada": "07:00",
+    "saida": "15:00"
+  },
+  "permissoes": [
+    "checkin",
+    "checkout",
+    "reservas_visualizar",
+    "reservas_editar"
+  ],
+  "data_admissao": "2022-08-01",
+  "salario": 3200,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc006')",
+  "nome": "Marcos Silveira",
+  "cpf": "123.456.789-22",
+  "email": "marcos.silveira@hotelnebula.com",
+  "telefone": "+55 11 98765-1122",
+  "cargo": "gerente_geral",
+  "departamento": "administracao",
+  "turno": {
+    "tipo": "comercial",
+    "entrada": "09:00",
+    "saida": "18:00"
+  },
+  "permissoes": [
+    "checkin",
+    "checkout",
+    "reservas_visualizar",
+    "reservas_editar",
+    "financeiro_total",
+    "usuarios_gerenciar",
+    "relatorios_exportar"
+  ],
+  "data_admissao": "2020-01-15",
+  "salario": 8500,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc007')",
+  "nome": "Amanda Rocha",
+  "cpf": "234.567.890-33",
+  "email": "amanda.rocha@hotelnebula.com",
+  "telefone": "+55 11 99188-3344",
+  "cargo": "recepcionista",
+  "departamento": "recepcao",
+  "turno": {
+    "tipo": "tarde",
+    "entrada": "15:00",
+    "saida": "23:00"
+  },
+  "permissoes": [
+    "checkin",
+    "checkout",
+    "reservas_visualizar",
+    "reservas_editar"
+  ],
+  "data_admissao": "2023-03-10",
+  "salario": 3200,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc008')",
+  "nome": "Ricardo Souza",
+  "cpf": "345.678.901-44",
+  "email": "ricardo.souza@hotelnebula.com",
+  "telefone": "+55 21 98222-5566",
+  "cargo": "auditor_noturno",
+  "departamento": "recepcao",
+  "turno": {
+    "tipo": "noite",
+    "entrada": "23:00",
+    "saida": "07:00"
+  },
+  "permissoes": [
+    "checkin",
+    "checkout",
+    "reservas_visualizar",
+    "fechamento_caixa",
+    "relatorios_visualizar"
+  ],
+  "data_admissao": "2021-11-20",
+  "salario": 4100,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc009')",
+  "nome": "Beatriz Costa",
+  "cpf": "456.789.012-55",
+  "email": "beatriz.costa@hotelnebula.com",
+  "telefone": "+55 31 97333-4455",
+  "cargo": "governanta",
+  "departamento": "governanca",
+  "turno": {
+    "tipo": "manha",
+    "entrada": "07:00",
+    "saida": "15:00"
+  },
+  "permissoes": [
+    "quartos_status",
+    "quartos_bloquear",
+    "estoque_visualizar",
+    "solicitacoes_atender"
+  ],
+  "data_admissao": "2019-05-02",
+  "salario": 4800,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc010')",
+  "nome": "Lucas Almeida",
+  "cpf": "567.890.123-66",
+  "email": "lucas.almeida@hotelnebula.com",
+  "telefone": "+55 11 96444-7788",
+  "cargo": "camareiro",
+  "departamento": "governanca",
+  "turno": {
+    "tipo": "manha",
+    "entrada": "08:00",
+    "saida": "16:00"
+  },
+  "permissoes": [
+    "quartos_status",
+    "solicitacoes_atender"
+  ],
+  "data_admissao": "2024-02-01",
+  "salario": 2400,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc011')",
+  "nome": "Fernanda Lima",
+  "cpf": "678.901.234-77",
+  "email": "fernanda.lima@hotelnebula.com",
+  "telefone": "+55 19 99555-8899",
+  "cargo": "analista_financeiro",
+  "departamento": "financeiro",
+  "turno": {
+    "tipo": "comercial",
+    "entrada": "09:00",
+    "saida": "18:00"
+  },
+  "permissoes": [
+    "financeiro_total",
+    "relatorios_exportar",
+    "faturamento_visualizar"
+  ],
+  "data_admissao": "2022-04-18",
+  "salario": 5200,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc012')",
+  "nome": "Rodrigo Santos",
+  "cpf": "789.012.345-88",
+  "email": "rodrigo.santos@hotelnebula.com",
+  "telefone": "+55 71 98111-2233",
+  "cargo": "auxiliar_manutencao",
+  "departamento": "manutencao",
+  "turno": {
+    "tipo": "tarde",
+    "entrada": "14:00",
+    "saida": "22:00"
+  },
+  "permissoes": [
+    "manutencao_chamados",
+    "quartos_bloquear"
+  ],
+  "data_admissao": "2023-09-01",
+  "salario": 2800,
+  "ativo": false
+},
+{
+  "_id": "ObjectId('fnc013')",
+  "nome": "Camila Oliveira",
+  "cpf": "890.123.456-99",
+  "email": "camila.oliveira@hotelnebula.com",
+  "telefone": "+55 85 99333-5566",
+  "cargo": "chef_cozinha",
+  "departamento": "alimentos_bebidas",
+  "turno": {
+    "tipo": "tarde",
+    "entrada": "16:00",
+    "saida": "00:00"
+  },
+  "permissoes": [
+    "cardapio_editar",
+    "estoque_visualizar",
+    "estoque_editar"
+  ],
+  "data_admissao": "2021-07-12",
+  "salario": 6000,
+  "ativo": true
+},
+{
+  "_id": "ObjectId('fnc014')",
+  "nome": "Thiago Barbosa",
+  "cpf": "901.234.567-00",
+  "email": "thiago.barbosa@hotelnebula.com",
+  "telefone": "+55 41 98888-9900",
+  "cargo": "agente_reservas",
+  "departamento": "comercial",
+  "turno": {
+    "tipo": "comercial",
+    "entrada": "08:30",
+    "saida": "17:30"
+  },
+  "permissoes": [
+    "reservas_visualizar",
+    "reservas_editar",
+    "clientes_cadastrar"
+  ],
+  "data_admissao": "2024-05-10",
+  "salario": 3500,
+  "ativo": true
+}]

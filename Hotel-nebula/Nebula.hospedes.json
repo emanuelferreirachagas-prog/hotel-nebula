@@ -1,0 +1,240 @@
+[{
+  "_id": "ObjectId('hsp001')",
+  "nome": "Carlos Andrade",
+  "cpf": "123.456.789-00",
+  "email": "carlos.andrade@email.com",
+  "telefone": "+55 11 98765-4321",
+  "data_nascimento": "1985-03-22",
+  "nacionalidade": "Brasileiro",
+  "endereco": {
+    "logradouro": "Rua das Palmeiras, 142",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "cep": "01310-100",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "suite",
+    "andar_alto": true,
+    "fumante": false,
+    "cama": "king"
+  },
+  "data_cadastro": "2024-01-15T10:30:00Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp002')",
+  "nome": "Mariana Souza",
+  "cpf": "987.654.321-11",
+  "email": "mariana.souza@email.com",
+  "telefone": "+55 21 99888-7766",
+  "data_nascimento": "1992-07-08",
+  "nacionalidade": "Brasileira",
+  "endereco": {
+    "logradouro": "Avenida Atlântica, 405",
+    "cidade": "Rio de Janeiro",
+    "estado": "RJ",
+    "cep": "22021-001",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "standard",
+    "andar_alto": false,
+    "fumante": false,
+    "cama": "queen"
+  },
+  "data_cadastro": "2024-02-10T14:22:15Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp003')",
+  "nome": "Ricardo Mendes",
+  "cpf": "456.123.789-22",
+  "email": "ricardo.mendes@email.com",
+  "telefone": "+55 31 98654-3210",
+  "data_nascimento": "1978-11-30",
+  "nacionalidade": "Brasileiro",
+  "endereco": {
+    "logradouro": "Rua Bahia, 980",
+    "cidade": "Belo Horizonte",
+    "estado": "MG",
+    "cep": "30160-011",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "master",
+    "andar_alto": true,
+    "fumante": true,
+    "cama": "king"
+  },
+  "data_cadastro": "2024-02-18T09:15:00Z",
+  "ativo": false
+},
+{
+  "_id": "ObjectId('hsp004')",
+  "nome": "Beatriz Alencar",
+  "cpf": "321.654.987-33",
+  "email": "beatriz.a@email.com",
+  "telefone": "+55 81 97321-4567",
+  "data_nascimento": "1995-01-12",
+  "nacionalidade": "Brasileira",
+  "endereco": {
+    "logradouro": "Rua da Aurora, 250",
+    "cidade": "Recife",
+    "estado": "PE",
+    "cep": "50050-000",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "suite",
+    "andar_alto": true,
+    "fumante": false,
+    "cama": "solteiro"
+  },
+  "data_cadastro": "2024-03-01T11:45:30Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp005')",
+  "nome": "Fernando Silva",
+  "cpf": "789.456.123-44",
+  "email": "fernando.silva@email.com",
+  "telefone": "+55 51 99123-8844",
+  "data_nascimento": "1989-05-17",
+  "nacionalidade": "Brasileiro",
+  "endereco": {
+    "logradouro": "Avenida Paulista, 2000",
+    "cidade": "São Paulo",
+    "estado": "SP",
+    "cep": "01311-300",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "standard",
+    "andar_alto": false,
+    "fumante": false,
+    "cama": "casal"
+  },
+  "data_cadastro": "2024-03-12T16:20:00Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp006')",
+  "nome": "Juliana Costa",
+  "cpf": "147.258.369-55",
+  "email": "ju.costa@email.com",
+  "telefone": "+55 61 98222-3344",
+  "data_nascimento": "1983-10-25",
+  "nacionalidade": "Brasileira",
+  "endereco": {
+    "logradouro": "CLS 405 Bloco C, 12",
+    "cidade": "Brasília",
+    "estado": "DF",
+    "cep": "70242-530",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "suite",
+    "andar_alto": true,
+    "fumante": false,
+    "cama": "queen"
+  },
+  "data_cadastro": "2024-03-29T08:05:10Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp007')",
+  "nome": "Lucas Martins",
+  "cpf": "258.369.147-66",
+  "email": "lucas.m@email.com",
+  "telefone": "+55 41 98711-2233",
+  "data_nascimento": "1990-12-03",
+  "nacionalidade": "Brasileiro",
+  "endereco": {
+    "logradouro": "Rua XV de Novembro, 1200",
+    "cidade": "Curitiba",
+    "estado": "PR",
+    "cep": "80020-300",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "master",
+    "andar_alto": false,
+    "fumante": false,
+    "cama": "king"
+  },
+  "data_cadastro": "2024-04-05T17:40:00Z",
+  "ativo": false
+},
+{
+  "_id": "ObjectId('hsp008')",
+  "nome": "Camila Rodrigues",
+  "cpf": "369.147.258-77",
+  "email": "camila.r@email.com",
+  "telefone": "+55 71 99344-5566",
+  "data_nascimento": "1994-04-14",
+  "nacionalidade": "Brasileira",
+  "endereco": {
+    "logradouro": "Avenida Sete de Setembro, 850",
+    "cidade": "Salvador",
+    "estado": "BA",
+    "cep": "40060-001",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "standard",
+    "andar_alto": true,
+    "fumante": true,
+    "cama": "casal"
+  },
+  "data_cadastro": "2024-04-15T13:10:25Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp009')",
+  "nome": "John Smith",
+  "cpf": "000.000.000-00",
+  "email": "john.smith@email.com",
+  "telefone": "+1 555-0199",
+  "data_nascimento": "1980-08-19",
+  "nacionalidade": "Americano",
+  "endereco": {
+    "logradouro": "5th Avenue, 711",
+    "cidade": "New York",
+    "estado": "NY",
+    "cep": "10022",
+    "pais": "Estados Unidos"
+  },
+  "preferencias": {
+    "tipo_quarto": "suite",
+    "andar_alto": true,
+    "fumante": false,
+    "cama": "king"
+  },
+  "data_cadastro": "2024-04-20T10:00:00Z",
+  "ativo": true
+},
+{
+  "_id": "ObjectId('hsp010')",
+  "nome": "Pedro Oliveira",
+  "cpf": "852.963.741-88",
+  "email": "pedro.oliveira@email.com",
+  "telefone": "+55 85 98111-9988",
+  "data_nascimento": "1987-06-21",
+  "nacionalidade": "Brasileiro",
+  "endereco": {
+    "logradouro": "Avenida Beira Mar, 2200",
+    "cidade": "Fortaleza",
+    "estado": "CE",
+    "cep": "60165-121",
+    "pais": "Brasil"
+  },
+  "preferencias": {
+    "tipo_quarto": "standard",
+    "andar_alto": false,
+    "fumante": false,
+    "cama": "queen"
+  },
+  "data_cadastro": "2024-05-02T15:50:45Z",
+  "ativo": true
+}]
